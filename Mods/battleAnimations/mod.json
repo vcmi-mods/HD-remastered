@@ -1,18 +1,18 @@
 {
-  "author": " Suft, Berserker, Daemon_n, Myoffice91, Grossmaster, Wessonsm, Raistlin, Sandris. Ported to VCMI by George King",
-  "version": "0.3.0",
-  "licenseName": "Creative Commons Attribution-ShareAlike",
-  "licenseURL": "http://creativecommons.org/licenses/by-sa/4.0/deed",
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "name": "HD battle animations",
-  "description": "HD battle heroes and Crusader animations, matching the reference DEF layouts. Disable to retain original battle graphics.",
-  "modType": "Graphical",
-  "keepDisabled": false,
-  "softDepends": [
-    "hota.heroes3DataPatch",
-    "wake-of-gods.wogGraphicFix.wf_heroes",
-    "wake-of-gods.wogGraphicFix.wf_h3creatures"
-  ]
+	"author" : " Suft, Berserker, Daemon_n, Myoffice91, Grossmaster, Wessonsm, Raistlin, Sandris. Ported to VCMI by George King",
+	"version" : "0.3.0",
+	"licenseName" : "Creative Commons Attribution-ShareAlike",
+	"licenseURL" : "http://creativecommons.org/licenses/by-sa/4.0/deed",
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"name" : "HD battle animations",
+	"description" : "HD battle heroes and Crusader animations, matching the reference DEF layouts. Disable to retain original battle graphics.",
+	"modType" : "Graphical",
+	"keepDisabled" : false,
+	"softDepends" : [
+		"hota.heroes3DataPatch",
+		"wake-of-gods.wogGraphicFix.wf_heroes",
+		"wake-of-gods.wogGraphicFix.wf_h3creatures"
+	]
 }

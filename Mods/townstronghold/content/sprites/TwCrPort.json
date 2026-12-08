@@ -1,75 +1,75 @@
 {
-  "images": [
-    {
-      "group": 0,
-      "frame": 86,
-      "file": "0_86.png"
-    },
-    {
-      "group": 0,
-      "frame": 87,
-      "file": "0_87.png"
-    },
-    {
-      "group": 0,
-      "frame": 88,
-      "file": "0_88.png"
-    },
-    {
-      "group": 0,
-      "frame": 89,
-      "file": "0_89.png"
-    },
-    {
-      "group": 0,
-      "frame": 90,
-      "file": "0_90.png"
-    },
-    {
-      "group": 0,
-      "frame": 91,
-      "file": "0_91.png"
-    },
-    {
-      "group": 0,
-      "frame": 92,
-      "file": "0_92.png"
-    },
-    {
-      "group": 0,
-      "frame": 93,
-      "file": "0_93.png"
-    },
-    {
-      "group": 0,
-      "frame": 94,
-      "file": "0_94.png"
-    },
-    {
-      "group": 0,
-      "frame": 95,
-      "file": "0_95.png"
-    },
-    {
-      "group": 0,
-      "frame": 96,
-      "file": "0_96.png"
-    },
-    {
-      "group": 0,
-      "frame": 97,
-      "file": "0_97.png"
-    },
-    {
-      "group": 0,
-      "frame": 98,
-      "file": "0_98.png"
-    },
-    {
-      "group": 0,
-      "frame": 99,
-      "file": "0_99.png"
-    }
-  ],
-  "basepath": "TwCrPort/"
+	"images" : [
+		{
+			"group" : 0,
+			"frame" : 86,
+			"file" : "0_86.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 87,
+			"file" : "0_87.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 88,
+			"file" : "0_88.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 89,
+			"file" : "0_89.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 90,
+			"file" : "0_90.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 91,
+			"file" : "0_91.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 92,
+			"file" : "0_92.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 93,
+			"file" : "0_93.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 94,
+			"file" : "0_94.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 95,
+			"file" : "0_95.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 96,
+			"file" : "0_96.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 97,
+			"file" : "0_97.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 98,
+			"file" : "0_98.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 99,
+			"file" : "0_99.png"
+		}
+	],
+	"basepath" : "TwCrPort/"
 }

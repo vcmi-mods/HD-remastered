@@ -1,16 +1,16 @@
 {
-  "author": " Suft, Berserker, Daemon_n, Myoffice91, Grossmaster, Wessonsm, Raistlin, Sandris. Ported to VCMI by George King",
-  "version": "0.3.0",
-  "licenseName": "Creative Commons Attribution-ShareAlike",
-  "licenseURL": "http://creativecommons.org/licenses/by-sa/4.0/deed",
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "name": "HD Necropolis Grail puzzle",
-  "description": "Optional complete 48-piece ERA Necropolis puzzle. Keep disabled with HotA data patch to preserve its puzzle pieces.",
-  "modType": "Graphical",
-  "keepDisabled": true,
-  "conflicts": [
-    "hota.heroes3datapatch"
-  ]
+	"author" : " Suft, Berserker, Daemon_n, Myoffice91, Grossmaster, Wessonsm, Raistlin, Sandris. Ported to VCMI by George King",
+	"version" : "0.3.0",
+	"licenseName" : "Creative Commons Attribution-ShareAlike",
+	"licenseURL" : "http://creativecommons.org/licenses/by-sa/4.0/deed",
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"name" : "HD Necropolis Grail puzzle",
+	"description" : "Optional complete 48-piece ERA Necropolis puzzle. Keep disabled with HotA data patch to preserve its puzzle pieces.",
+	"modType" : "Graphical",
+	"keepDisabled" : true,
+	"conflicts" : [
+		"hota.heroes3datapatch"
+	]
 }

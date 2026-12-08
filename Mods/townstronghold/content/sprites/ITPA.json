@@ -1,25 +1,25 @@
 {
-  "images": [
-    {
-      "group": 0,
-      "frame": 14,
-      "file": "0_14.png"
-    },
-    {
-      "group": 0,
-      "frame": 15,
-      "file": "0_15.png"
-    },
-    {
-      "group": 0,
-      "frame": 32,
-      "file": "0_32.png"
-    },
-    {
-      "group": 0,
-      "frame": 33,
-      "file": "0_33.png"
-    }
-  ],
-  "basepath": "ITPA/"
+	"images" : [
+		{
+			"group" : 0,
+			"frame" : 14,
+			"file" : "0_14.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 15,
+			"file" : "0_15.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 32,
+			"file" : "0_32.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 33,
+			"file" : "0_33.png"
+		}
+	],
+	"basepath" : "ITPA/"
 }

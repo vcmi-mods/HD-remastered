@@ -1,16 +1,16 @@
 {
-  "author": " Suft, Berserker, Daemon_n, Myoffice91, Grossmaster, Wessonsm, Raistlin, Sandris. Ported to VCMI by George King",
-  "version": "0.3.0",
-  "licenseName": "Creative Commons Attribution-ShareAlike",
-  "licenseURL": "http://creativecommons.org/licenses/by-sa/4.0/deed",
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "name": "HD interface graphics",
-  "description": "Disable this module and HD flags/difficulty buttons before enabling New-style Interface. HD town icons remain controlled by the individual town modules.",
-  "modType": "Graphical",
-  "keepDisabled": false,
-  "conflicts": [
-    "new-interface-mod.new_style_interface"
-  ]
+	"author" : " Suft, Berserker, Daemon_n, Myoffice91, Grossmaster, Wessonsm, Raistlin, Sandris. Ported to VCMI by George King",
+	"version" : "0.3.0",
+	"licenseName" : "Creative Commons Attribution-ShareAlike",
+	"licenseURL" : "http://creativecommons.org/licenses/by-sa/4.0/deed",
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"name" : "HD interface graphics",
+	"description" : "Disable this module and HD flags/difficulty buttons before enabling New-style Interface. HD town icons remain controlled by the individual town modules.",
+	"modType" : "Graphical",
+	"keepDisabled" : false,
+	"conflicts" : [
+		"new-interface-mod.new_style_interface"
+	]
 }

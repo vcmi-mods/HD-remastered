@@ -1,230 +1,230 @@
 {
-  "basepath": "AH01_/",
-  "images": [
-    {
-      "group": 0,
-      "frame": 0,
-      "file": "0_0.png"
-    },
-    {
-      "group": 1,
-      "frame": 0,
-      "file": "1_0.png"
-    },
-    {
-      "group": 2,
-      "frame": 0,
-      "file": "2_0.png"
-    },
-    {
-      "group": 3,
-      "frame": 0,
-      "file": "3_0.png"
-    },
-    {
-      "group": 4,
-      "frame": 0,
-      "file": "4_0.png"
-    },
-    {
-      "group": 5,
-      "frame": 0,
-      "file": "5_0.png"
-    },
-    {
-      "group": 5,
-      "frame": 1,
-      "file": "5_1.png"
-    },
-    {
-      "group": 5,
-      "frame": 2,
-      "file": "5_2.png"
-    },
-    {
-      "group": 5,
-      "frame": 3,
-      "file": "5_3.png"
-    },
-    {
-      "group": 5,
-      "frame": 4,
-      "file": "5_4.png"
-    },
-    {
-      "group": 5,
-      "frame": 5,
-      "file": "5_5.png"
-    },
-    {
-      "group": 5,
-      "frame": 6,
-      "file": "5_6.png"
-    },
-    {
-      "group": 5,
-      "frame": 7,
-      "file": "5_7.png"
-    },
-    {
-      "group": 6,
-      "frame": 0,
-      "file": "6_0.png"
-    },
-    {
-      "group": 6,
-      "frame": 1,
-      "file": "6_1.png"
-    },
-    {
-      "group": 6,
-      "frame": 2,
-      "file": "6_2.png"
-    },
-    {
-      "group": 6,
-      "frame": 3,
-      "file": "6_3.png"
-    },
-    {
-      "group": 6,
-      "frame": 4,
-      "file": "6_4.png"
-    },
-    {
-      "group": 6,
-      "frame": 5,
-      "file": "6_5.png"
-    },
-    {
-      "group": 6,
-      "frame": 6,
-      "file": "6_6.png"
-    },
-    {
-      "group": 6,
-      "frame": 7,
-      "file": "6_7.png"
-    },
-    {
-      "group": 7,
-      "frame": 0,
-      "file": "7_0.png"
-    },
-    {
-      "group": 7,
-      "frame": 1,
-      "file": "7_1.png"
-    },
-    {
-      "group": 7,
-      "frame": 2,
-      "file": "7_2.png"
-    },
-    {
-      "group": 7,
-      "frame": 3,
-      "file": "7_3.png"
-    },
-    {
-      "group": 7,
-      "frame": 4,
-      "file": "7_4.png"
-    },
-    {
-      "group": 7,
-      "frame": 5,
-      "file": "7_5.png"
-    },
-    {
-      "group": 7,
-      "frame": 6,
-      "file": "7_6.png"
-    },
-    {
-      "group": 7,
-      "frame": 7,
-      "file": "7_7.png"
-    },
-    {
-      "group": 8,
-      "frame": 0,
-      "file": "8_0.png"
-    },
-    {
-      "group": 8,
-      "frame": 1,
-      "file": "8_1.png"
-    },
-    {
-      "group": 8,
-      "frame": 2,
-      "file": "8_2.png"
-    },
-    {
-      "group": 8,
-      "frame": 3,
-      "file": "8_3.png"
-    },
-    {
-      "group": 8,
-      "frame": 4,
-      "file": "8_4.png"
-    },
-    {
-      "group": 8,
-      "frame": 5,
-      "file": "8_5.png"
-    },
-    {
-      "group": 8,
-      "frame": 6,
-      "file": "8_6.png"
-    },
-    {
-      "group": 8,
-      "frame": 7,
-      "file": "8_7.png"
-    },
-    {
-      "group": 9,
-      "frame": 0,
-      "file": "9_0.png"
-    },
-    {
-      "group": 9,
-      "frame": 1,
-      "file": "9_1.png"
-    },
-    {
-      "group": 9,
-      "frame": 2,
-      "file": "9_2.png"
-    },
-    {
-      "group": 9,
-      "frame": 3,
-      "file": "9_3.png"
-    },
-    {
-      "group": 9,
-      "frame": 4,
-      "file": "9_4.png"
-    },
-    {
-      "group": 9,
-      "frame": 5,
-      "file": "9_5.png"
-    },
-    {
-      "group": 9,
-      "frame": 6,
-      "file": "9_6.png"
-    },
-    {
-      "group": 9,
-      "frame": 7,
-      "file": "9_7.png"
-    }
-  ]
+	"basepath" : "AH01_/",
+	"images" : [
+		{
+			"group" : 0,
+			"frame" : 0,
+			"file" : "0_0.png"
+		},
+		{
+			"group" : 1,
+			"frame" : 0,
+			"file" : "1_0.png"
+		},
+		{
+			"group" : 2,
+			"frame" : 0,
+			"file" : "2_0.png"
+		},
+		{
+			"group" : 3,
+			"frame" : 0,
+			"file" : "3_0.png"
+		},
+		{
+			"group" : 4,
+			"frame" : 0,
+			"file" : "4_0.png"
+		},
+		{
+			"group" : 5,
+			"frame" : 0,
+			"file" : "5_0.png"
+		},
+		{
+			"group" : 5,
+			"frame" : 1,
+			"file" : "5_1.png"
+		},
+		{
+			"group" : 5,
+			"frame" : 2,
+			"file" : "5_2.png"
+		},
+		{
+			"group" : 5,
+			"frame" : 3,
+			"file" : "5_3.png"
+		},
+		{
+			"group" : 5,
+			"frame" : 4,
+			"file" : "5_4.png"
+		},
+		{
+			"group" : 5,
+			"frame" : 5,
+			"file" : "5_5.png"
+		},
+		{
+			"group" : 5,
+			"frame" : 6,
+			"file" : "5_6.png"
+		},
+		{
+			"group" : 5,
+			"frame" : 7,
+			"file" : "5_7.png"
+		},
+		{
+			"group" : 6,
+			"frame" : 0,
+			"file" : "6_0.png"
+		},
+		{
+			"group" : 6,
+			"frame" : 1,
+			"file" : "6_1.png"
+		},
+		{
+			"group" : 6,
+			"frame" : 2,
+			"file" : "6_2.png"
+		},
+		{
+			"group" : 6,
+			"frame" : 3,
+			"file" : "6_3.png"
+		},
+		{
+			"group" : 6,
+			"frame" : 4,
+			"file" : "6_4.png"
+		},
+		{
+			"group" : 6,
+			"frame" : 5,
+			"file" : "6_5.png"
+		},
+		{
+			"group" : 6,
+			"frame" : 6,
+			"file" : "6_6.png"
+		},
+		{
+			"group" : 6,
+			"frame" : 7,
+			"file" : "6_7.png"
+		},
+		{
+			"group" : 7,
+			"frame" : 0,
+			"file" : "7_0.png"
+		},
+		{
+			"group" : 7,
+			"frame" : 1,
+			"file" : "7_1.png"
+		},
+		{
+			"group" : 7,
+			"frame" : 2,
+			"file" : "7_2.png"
+		},
+		{
+			"group" : 7,
+			"frame" : 3,
+			"file" : "7_3.png"
+		},
+		{
+			"group" : 7,
+			"frame" : 4,
+			"file" : "7_4.png"
+		},
+		{
+			"group" : 7,
+			"frame" : 5,
+			"file" : "7_5.png"
+		},
+		{
+			"group" : 7,
+			"frame" : 6,
+			"file" : "7_6.png"
+		},
+		{
+			"group" : 7,
+			"frame" : 7,
+			"file" : "7_7.png"
+		},
+		{
+			"group" : 8,
+			"frame" : 0,
+			"file" : "8_0.png"
+		},
+		{
+			"group" : 8,
+			"frame" : 1,
+			"file" : "8_1.png"
+		},
+		{
+			"group" : 8,
+			"frame" : 2,
+			"file" : "8_2.png"
+		},
+		{
+			"group" : 8,
+			"frame" : 3,
+			"file" : "8_3.png"
+		},
+		{
+			"group" : 8,
+			"frame" : 4,
+			"file" : "8_4.png"
+		},
+		{
+			"group" : 8,
+			"frame" : 5,
+			"file" : "8_5.png"
+		},
+		{
+			"group" : 8,
+			"frame" : 6,
+			"file" : "8_6.png"
+		},
+		{
+			"group" : 8,
+			"frame" : 7,
+			"file" : "8_7.png"
+		},
+		{
+			"group" : 9,
+			"frame" : 0,
+			"file" : "9_0.png"
+		},
+		{
+			"group" : 9,
+			"frame" : 1,
+			"file" : "9_1.png"
+		},
+		{
+			"group" : 9,
+			"frame" : 2,
+			"file" : "9_2.png"
+		},
+		{
+			"group" : 9,
+			"frame" : 3,
+			"file" : "9_3.png"
+		},
+		{
+			"group" : 9,
+			"frame" : 4,
+			"file" : "9_4.png"
+		},
+		{
+			"group" : 9,
+			"frame" : 5,
+			"file" : "9_5.png"
+		},
+		{
+			"group" : 9,
+			"frame" : 6,
+			"file" : "9_6.png"
+		},
+		{
+			"group" : 9,
+			"frame" : 7,
+			"file" : "9_7.png"
+		}
+	]
 }

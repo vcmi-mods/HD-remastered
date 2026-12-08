@@ -1,16 +1,16 @@
 {
-  "author": " Suft, Berserker, Daemon_n, Myoffice91, Grossmaster, Wessonsm, Raistlin, Sandris. Ported to VCMI by George King",
-  "version": "0.3.0",
-  "licenseName": "Creative Commons Attribution-ShareAlike",
-  "licenseURL": "http://creativecommons.org/licenses/by-sa/4.0/deed",
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "name": "HD terrains",
-  "description": "Disable this module before enabling small-era-mods.new terrains.",
-  "modType": "Graphical",
-  "keepDisabled": false,
-  "conflicts": [
-    "small-era-mods.new terrains"
-  ]
+	"author" : " Suft, Berserker, Daemon_n, Myoffice91, Grossmaster, Wessonsm, Raistlin, Sandris. Ported to VCMI by George King",
+	"version" : "0.3.0",
+	"licenseName" : "Creative Commons Attribution-ShareAlike",
+	"licenseURL" : "http://creativecommons.org/licenses/by-sa/4.0/deed",
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"name" : "HD terrains",
+	"description" : "Disable this module before enabling small-era-mods.new terrains.",
+	"modType" : "Graphical",
+	"keepDisabled" : false,
+	"conflicts" : [
+		"small-era-mods.new terrains"
+	]
 }

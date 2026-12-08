@@ -1,25 +1,25 @@
 {
-  "images": [
-    {
-      "group": 0,
-      "frame": 12,
-      "file": "0_12.png"
-    },
-    {
-      "group": 0,
-      "frame": 13,
-      "file": "0_13.png"
-    },
-    {
-      "group": 0,
-      "frame": 30,
-      "file": "0_30.png"
-    },
-    {
-      "group": 0,
-      "frame": 31,
-      "file": "0_31.png"
-    }
-  ],
-  "basepath": "ITPT/"
+	"images" : [
+		{
+			"group" : 0,
+			"frame" : 12,
+			"file" : "0_12.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 13,
+			"file" : "0_13.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 30,
+			"file" : "0_30.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 31,
+			"file" : "0_31.png"
+		}
+	],
+	"basepath" : "ITPT/"
 }

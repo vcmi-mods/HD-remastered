@@ -1,17 +1,17 @@
 {
-  "author": " Suft, Berserker, Daemon_n, Myoffice91, Grossmaster, Wessonsm, Raistlin, Sandris. Ported to VCMI by George King",
-  "version": "0.3.0",
-  "licenseName": "Creative Commons Attribution-ShareAlike",
-  "licenseURL": "http://creativecommons.org/licenses/by-sa/4.0/deed",
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "name": "Necropolis HD",
-  "description": "HD town building animations and hall icons. Disable only this town module when using an alternate townscreen for the same faction.",
-  "modType": "Graphical",
-  "keepDisabled": false,
-  "conflicts": [
-    "alternate-townscreens.ghost-necropolis",
-    "alternate-townscreens.mirror-towns.necropolis"
-  ]
+	"author" : " Suft, Berserker, Daemon_n, Myoffice91, Grossmaster, Wessonsm, Raistlin, Sandris. Ported to VCMI by George King",
+	"version" : "0.3.0",
+	"licenseName" : "Creative Commons Attribution-ShareAlike",
+	"licenseURL" : "http://creativecommons.org/licenses/by-sa/4.0/deed",
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"name" : "Necropolis HD",
+	"description" : "HD town building animations and hall icons. Disable only this town module when using an alternate townscreen for the same faction.",
+	"modType" : "Graphical",
+	"keepDisabled" : false,
+	"conflicts" : [
+		"alternate-townscreens.ghost-necropolis",
+		"alternate-townscreens.mirror-towns.necropolis"
+	]
 }
