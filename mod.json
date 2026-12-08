@@ -1,67 +1,81 @@
 {
-	"name" : "Heroes III HD Edition Remastered",
-	"description" : "Adds high-resolution 32-bit graphics from the ERA HD Edition mod, including enhanced adventure map visuals and interface elements.",
-	"modType" : "Graphical",
-	"author" : " Suft, Berserker, Daemon_n, Myoffice91, Grossmaster, Wessonsm, Raistlin, Sandris. Ported to VCMI by George King",
-	"contact" : "http://wforum.heroes35.net/showthread.php?tid=5821",
-	"licenseName" : "Creative Commons Attribution-ShareAlike",
-	"licenseURL" : "http://creativecommons.org/licenses/by-sa/4.0/deed",
-	"version" : "0.2",
-	"changelog" : {
-		"0.2" : [
-			"Added softdepencies"
-		],
-		"0.1" : [
-			"Initial port of 0.7.7.6 without few files and just for base game"
-		]
-	},
-	"compatibility" : {
-		"min" : "1.6.0"
-	},
-	"softDepends" : [
-		"hota.heroes3DataPatch",
-		"wake-of-gods.animatedTrees",
-		"wake-of-gods.heroes3datapatch",
-		"wake-of-gods.heroes3datapatch.heroes3datapatchera",
-		"wake-of-gods.wogGraphicFix.wf_animatedTrees",
-		"wake-of-gods.wogGraphicFix.wf_artifacts",
-		"wake-of-gods.wogGraphicFix.wf_h3creatures",
-		"wake-of-gods.wogGraphicFix.wf_mapObjects",
-		"wake-of-gods.wogGraphicFix.wf_heroes3DataPatch"
-	],
-	"czech" : {
-		"name" : "Heroes III HD Edition Remastered",
-		"description" : "Přidává 32bitovou grafiku ve vysokém rozlišení z modu ERA HD Edition, včetně vylepšených prvků mapy dobrodružství a uživatelského rozhraní.",
-		"translations" : [
-			"translation/czech.json"
-		]
-	},
-	"polish" : {
-		"name" : "Heroes III HD Edition Remastered",
-		"description" : "Dodaje 32-bitową grafikę w wysokiej rozdzielczości z moda ERA HD Edition, w tym ulepszone elementy mapy przygody i interfejsu użytkownika.",
-		"translations" : [
-			"translation/polish.json"
-		]
-	},
-	"german" : {
-		"name" : "Heroes III HD Edition Remastered",
-		"description" : "Fügt 32-Bit-Grafiken in hoher Auflösung aus der ERA HD Edition hinzu, einschließlich verbesserter Abenteuerkarten- und Interface-Elemente.",
-		"translations" : [
-			"translation/german.json"
-		]
-	},
-	"ukrainian" : {
-		"name" : "Heroes III HD Edition Remastered",
-		"description" : "Додає 32-бітну графіку у високій роздільній здатності з моду ERA HD Edition, включаючи покращені елементи карти пригод і інтерфейсу.",
-		"translations" : [
-			"translation/ukrainian.json"
-		]
-	},
-	"russian" : {
-		"name" : "Heroes III HD Edition Remastered",
-		"description" : "Добавляет 32-битную графику в высоком разрешении из мода ERA HD Edition, включая улучшенные элементы карты приключений и интерфейса.",
-		"translations" : [
-			"translation/russian.json"
-		]
-	}
+  "name": "Heroes III HD Edition Remastered",
+  "description": "Adds high-resolution 32-bit graphics from the ERA HD Edition mod, including enhanced adventure map visuals and interface elements.",
+  "modType": "Graphical",
+  "author": " Suft, Berserker, Daemon_n, Myoffice91, Grossmaster, Wessonsm, Raistlin, Sandris. Ported to VCMI by George King",
+  "contact": "http://wforum.heroes35.net/showthread.php?tid=5821",
+  "licenseName": "Creative Commons Attribution-ShareAlike",
+  "licenseURL": "http://creativecommons.org/licenses/by-sa/4.0/deed",
+  "version": "0.3.0",
+  "changelog": {
+    "0.3.0": [
+      "Update selected ERA HD Edition Remastered graphics using the 0.9.7.6.3.1 source inventory.",
+      "Add independently configurable town screens, interface, terrain, trees, flags and hero/battle animation modules.",
+      "Add optional English labels, hero portraits, alternate battle backgrounds and Necropolis Grail puzzle.",
+      "Improve animation mappings, PNG integrity and compatibility with other graphical mods, including locally generated official HD Edition.",
+      "Target VCMI 1.8; tested with build 964577d."
+    ],
+    "0.2": [
+      "Added softdepencies"
+    ],
+    "0.1": [
+      "Initial port of 0.7.7.6 without few files and just for base game"
+    ]
+  },
+  "compatibility": {
+    "min": "1.8.0"
+  },
+  "conflicts": [
+    "hd-edition",
+    "wake-of-gods.animatedtrees",
+    "wake-of-gods.animatedobjects",
+    "wake-of-gods.battledecorations",
+    "wake-of-gods.woggraphicfix.wf_animatedobjects"
+  ],
+  "softDepends": [
+    "wake-of-gods.h2icons",
+    "hota.heroes3DataPatch",
+    "wake-of-gods.heroes3datapatch",
+    "wake-of-gods.heroes3datapatch.heroes3datapatchera",
+    "wake-of-gods.wogGraphicFix.wf_animatedTrees",
+    "wake-of-gods.wogGraphicFix.wf_artifacts",
+    "wake-of-gods.wogGraphicFix.wf_h3creatures",
+    "wake-of-gods.wogGraphicFix.wf_mapObjects",
+    "wake-of-gods.wogGraphicFix.wf_heroes3DataPatch"
+  ],
+  "czech": {
+    "name": "Heroes III HD Edition Remastered",
+    "description": "Přidává 32bitovou grafiku ve vysokém rozlišení z modu ERA HD Edition, včetně vylepšených prvků mapy dobrodružství a uživatelského rozhraní.",
+    "translations": [
+      "translation/czech.json"
+    ]
+  },
+  "polish": {
+    "name": "Heroes III HD Edition Remastered",
+    "description": "Dodaje 32-bitową grafikę w wysokiej rozdzielczości z moda ERA HD Edition, w tym ulepszone elementy mapy przygody i interfejsu użytkownika.",
+    "translations": [
+      "translation/polish.json"
+    ]
+  },
+  "german": {
+    "name": "Heroes III HD Edition Remastered",
+    "description": "Fügt 32-Bit-Grafiken in hoher Auflösung aus der ERA HD Edition hinzu, einschließlich verbesserter Abenteuerkarten- und Interface-Elemente.",
+    "translations": [
+      "translation/german.json"
+    ]
+  },
+  "ukrainian": {
+    "name": "Heroes III HD Edition Remastered",
+    "description": "Додає 32-бітну графіку у високій роздільній здатності з моду ERA HD Edition, включаючи покращені елементи карти пригод і інтерфейсу.",
+    "translations": [
+      "translation/ukrainian.json"
+    ]
+  },
+  "russian": {
+    "name": "Heroes III HD Edition Remastered",
+    "description": "Добавляет 32-битную графику в высоком разрешении из мода ERA HD Edition, включая улучшенные элементы карты приключений и интерфейса.",
+    "translations": [
+      "translation/russian.json"
+    ]
+  }
 }

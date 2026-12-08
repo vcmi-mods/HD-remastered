@@ -1,0 +1,17 @@
+{
+  "author": " Suft, Berserker, Daemon_n, Myoffice91, Grossmaster, Wessonsm, Raistlin, Sandris. Ported to VCMI by George King",
+  "version": "0.3.0",
+  "licenseName": "Creative Commons Attribution-ShareAlike",
+  "licenseURL": "http://creativecommons.org/licenses/by-sa/4.0/deed",
+  "compatibility": {
+    "min": "1.8.0"
+  },
+  "name": "HD alternate battle backgrounds",
+  "description": "Optional five ERA battle backgrounds that replace HotA data patch / Autumn Rampart graphics. Keep disabled with those providers.",
+  "modType": "Graphical",
+  "keepDisabled": true,
+  "conflicts": [
+    "alternate-townscreens.rampart.autumn-rampart",
+    "hota.heroes3datapatch"
+  ]
+}

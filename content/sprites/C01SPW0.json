@@ -89,16 +89,6 @@
 			"group" : 0,
 			"frame" : 17,
 			"file" : "0_17.png"
-		},
-		{
-			"group" : 0,
-			"frame" : 18,
-			"file" : "0_18.png"
-		},
-		{
-			"group" : 0,
-			"frame" : 19,
-			"file" : "0_19.png"
 		}
 	],
 	"basepath" : "C01SPW0/"

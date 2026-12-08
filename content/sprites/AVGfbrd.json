@@ -99,11 +99,6 @@
 			"group" : 0,
 			"frame" : 19,
 			"file" : "0_19.png"
-		},
-		{
-			"group" : 0,
-			"frame" : 20,
-			"file" : "0_20.png"
 		}
 	],
 	"basepath" : "AVGfbrd/"

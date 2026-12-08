@@ -1,0 +1,110 @@
+{
+  "images": [
+    {
+      "group": 0,
+      "frame": 0,
+      "file": "0_0.png"
+    },
+    {
+      "group": 0,
+      "frame": 1,
+      "file": "0_1.png"
+    },
+    {
+      "group": 0,
+      "frame": 8,
+      "file": "0_8.png"
+    },
+    {
+      "group": 0,
+      "frame": 9,
+      "file": "0_9.png"
+    },
+    {
+      "group": 0,
+      "frame": 10,
+      "file": "0_10.png"
+    },
+    {
+      "group": 0,
+      "frame": 11,
+      "file": "0_11.png"
+    },
+    {
+      "group": 0,
+      "frame": 12,
+      "file": "0_12.png"
+    },
+    {
+      "group": 0,
+      "frame": 13,
+      "file": "0_13.png"
+    },
+    {
+      "group": 0,
+      "frame": 16,
+      "file": "0_16.png"
+    },
+    {
+      "group": 0,
+      "frame": 17,
+      "file": "0_17.png"
+    },
+    {
+      "group": 0,
+      "frame": 22,
+      "file": "0_22.png"
+    },
+    {
+      "group": 0,
+      "frame": 23,
+      "file": "0_23.png"
+    },
+    {
+      "group": 0,
+      "frame": 26,
+      "file": "0_26.png"
+    },
+    {
+      "group": 0,
+      "frame": 27,
+      "file": "0_27.png"
+    },
+    {
+      "group": 0,
+      "frame": 28,
+      "file": "0_28.png"
+    },
+    {
+      "group": 0,
+      "frame": 29,
+      "file": "0_29.png"
+    },
+    {
+      "group": 0,
+      "frame": 30,
+      "file": "0_30.png"
+    },
+    {
+      "group": 0,
+      "frame": 31,
+      "file": "0_31.png"
+    },
+    {
+      "group": 0,
+      "frame": 34,
+      "file": "0_34.png"
+    },
+    {
+      "group": 0,
+      "frame": 35,
+      "file": "0_35.png"
+    },
+    {
+      "group": 0,
+      "frame": 38,
+      "file": "0_38.png"
+    }
+  ],
+  "basepath": "ITPA/"
+}

@@ -1,0 +1,39 @@
+{
+  "author": " Suft, Berserker, Daemon_n, Myoffice91, Grossmaster, Wessonsm, Raistlin, Sandris. Ported to VCMI by George King",
+  "version": "0.3.0",
+  "licenseName": "Creative Commons Attribution-ShareAlike",
+  "licenseURL": "http://creativecommons.org/licenses/by-sa/4.0/deed",
+  "compatibility": {
+    "min": "1.8.0"
+  },
+  "name": "HD hero portraits",
+  "description": "Optional complete ERA portrait pairs. Keep disabled with HotA data patch, alternative portrait packs or campaigns that replace these portraits.",
+  "modType": "Graphical",
+  "keepDisabled": true,
+  "conflicts": [
+    "a-song-of-ice-and-fire",
+    "alternate-townscreens.rampart.autumn-rampart",
+    "campaings-pack.hota-campaigns-pack.archibald-and-roland-campaign",
+    "czech-map-pack.portraits",
+    "heroes3-new-design-portraits.castle",
+    "heroes3-new-design-portraits.conflux",
+    "heroes3-new-design-portraits.dungeon",
+    "heroes3-new-design-portraits.fortress",
+    "heroes3-new-design-portraits.inferno",
+    "heroes3-new-design-portraits.necropolis",
+    "heroes3-new-design-portraits.rampart",
+    "heroes3-new-design-portraits.specials",
+    "heroes3-new-design-portraits.stronghold",
+    "heroes3-new-design-portraits.tower",
+    "hota.heroes3datapatch",
+    "portraits-packs.aphra's stable diffusion portraits",
+    "portraits-packs.aphra's stable diffusion portraits.sdp-hota-override",
+    "portraits-packs.dtnmang portraits",
+    "portraits-packs.pack 01 portraits",
+    "portraits-packs.pack 02 portraits",
+    "portraits-packs.remastered-portraits",
+    "portraits-packs.stablediffusion ai portraits",
+    "portraits-packs.strikerx portraits",
+    "portraits-packs.vallex portraits"
+  ]
+}

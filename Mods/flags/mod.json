@@ -1,0 +1,17 @@
+{
+  "author": " Suft, Berserker, Daemon_n, Myoffice91, Grossmaster, Wessonsm, Raistlin, Sandris. Ported to VCMI by George King",
+  "version": "0.3.0",
+  "licenseName": "Creative Commons Attribution-ShareAlike",
+  "licenseURL": "http://creativecommons.org/licenses/by-sa/4.0/deed",
+  "compatibility": {
+    "min": "1.8.0"
+  },
+  "name": "HD player flags",
+  "description": "Optional HD graphics. Disable this module before enabling the alternative new-interface-mod.new_flags. Also disable before enabling New-style Interface.",
+  "modType": "Graphical",
+  "keepDisabled": false,
+  "conflicts": [
+    "new-interface-mod.new_flags",
+    "new-interface-mod.new_style_interface"
+  ]
+}

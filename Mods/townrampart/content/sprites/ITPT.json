@@ -1,0 +1,15 @@
+{
+  "images": [
+    {
+      "group": 0,
+      "frame": 2,
+      "file": "0_2.png"
+    },
+    {
+      "group": 0,
+      "frame": 3,
+      "file": "0_3.png"
+    }
+  ],
+  "basepath": "ITPT/"
+}

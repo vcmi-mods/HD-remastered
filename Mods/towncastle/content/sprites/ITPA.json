@@ -1,0 +1,25 @@
+{
+  "images": [
+    {
+      "group": 0,
+      "frame": 2,
+      "file": "0_2.png"
+    },
+    {
+      "group": 0,
+      "frame": 3,
+      "file": "0_3.png"
+    },
+    {
+      "group": 0,
+      "frame": 20,
+      "file": "0_20.png"
+    },
+    {
+      "group": 0,
+      "frame": 21,
+      "file": "0_21.png"
+    }
+  ],
+  "basepath": "ITPA/"
+}

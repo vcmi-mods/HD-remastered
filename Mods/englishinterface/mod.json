@@ -1,0 +1,14 @@
+{
+  "author": " Suft, Berserker, Daemon_n, Myoffice91, Grossmaster, Wessonsm, Raistlin, Sandris. Ported to VCMI by George King",
+  "version": "0.3.0",
+  "licenseName": "Creative Commons Attribution-ShareAlike",
+  "licenseURL": "http://creativecommons.org/licenses/by-sa/4.0/deed",
+  "compatibility": {
+    "min": "1.8.0"
+  },
+  "name": "English HD labels",
+  "description": "Optional English graphics for language-sensitive interface buttons. Leave disabled to preserve installed localization and lobby variants.",
+  "modType": "Translation",
+  "keepDisabled": true,
+  "language": "english"
+}
